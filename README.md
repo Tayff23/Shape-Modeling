@@ -34,5 +34,4 @@ This project demonstrates a simple 3D shape modeling task created using Onshape.
 
 ## Onshape Design
 
-Add your Onshape document link here.
- 
+https://cad.onshape.com/documents/23d519c0591ed7c2568691ab/w/7095497f60026278c6ab022c/e/49dd74c37eecefa297ebf89d?renderMode=0&uiState=6a5b9ac15c6f284beb5affc2 
